@@ -4,7 +4,7 @@ Copyright 2026 Signal Intelligence Systems Ltd.
 
 | Material | License |
 | --- | --- |
-| check.mjs and integrations/**/*.mjs | Apache-2.0 ([full text](LICENSES/Apache-2.0.txt)) |
+| check.mjs, integrations/**/*.mjs and integrations/langgraph-otel/*.py, integrations/langgraph-otel/requirements.txt | Apache-2.0 ([full text](LICENSES/Apache-2.0.txt)) |
 | examples/observations.json, examples/teaching-answers.json | CC BY 4.0 ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en)) |
 | README.md, integrations/**/README.md, integrations/otel-trace-adapter/example.json | CC BY 4.0 ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en)) |
 

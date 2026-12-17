@@ -27,6 +27,7 @@ The illustrative format has stable scenario IDs, ordered events, logical operati
 
 ## Integrate
 
+- [LangGraph + OpenTelemetry](integrations/langgraph-otel/): capture parallel nodes and retries, then check whether an acknowledged write reached SQLite.
 - [OpenTelemetry Trace Adapter v0.1](integrations/otel-trace-adapter/): local OTLP/JSON structural projection with an evidence sidecar.
 - [Agent Integration SDK v0.1](integrations/agent-integration-sdk/): Node.js read-only MCP client with contract and budget verification.
 
