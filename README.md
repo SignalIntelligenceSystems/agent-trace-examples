@@ -27,6 +27,8 @@ The illustrative format has stable scenario IDs, ordered events, logical operati
 
 ## Integrate
 
+- [Pydantic AI + OpenAI Agents SDK](integrations/effect-probe/): compare two acknowledged calls with zero, one or two stored rows.
+
 - [LangGraph + OpenTelemetry](integrations/langgraph-otel/): capture parallel nodes and retries, then check whether an acknowledged write reached SQLite.
 - [OpenTelemetry Trace Adapter v0.1](integrations/otel-trace-adapter/): local OTLP/JSON structural projection with an evidence sidecar.
 - [Agent Integration SDK v0.1](integrations/agent-integration-sdk/): Node.js read-only MCP client with contract and budget verification.
@@ -43,3 +45,4 @@ By Signal Intelligence Systems Ltd.
 ## License
 
 Example checker and integration code: Apache-2.0. Synthetic examples and original documentation: CC BY 4.0. See [LICENSE.md](LICENSE.md) for precise file scope and attribution.
+

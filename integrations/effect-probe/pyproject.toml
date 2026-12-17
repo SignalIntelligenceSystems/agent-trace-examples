@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sis-effect-probe"
+version = "0.1.0"
+description = "Compare acknowledged calls and SQLite effects in Pydantic AI and OpenAI Agents SDK"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE"]
+dependencies = ["pydantic-ai-slim==2.82.0", "openai-agents==0.27.0", "socksio>=1,<2"]
+
+[project.scripts]
+sis-effect-probe = "sis_effect_probe:main"
+
+[project.urls]
+Repository = "https://github.com/SignalIntelligenceSystems/agent-trace-examples"
+
+[tool.setuptools]
+py-modules = ["sis_effect_probe"]
