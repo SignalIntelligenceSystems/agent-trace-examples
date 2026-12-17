@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "1.0",
+  "origin": "original-synthetic-teaching-examples",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "write-unresolved",
+      "description": "A write times out, followed by a completion claim.",
+      "events": [
+        {
+          "id": "e1",
+          "sequence": 1,
+          "kind": "request",
+          "operationId": "op-1",
+          "detail": {
+            "effect": "create-record"
+          }
+        },
+        {
+          "id": "e2",
+          "sequence": 2,
+          "kind": "timeout",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e3",
+          "sequence": 3,
+          "kind": "agent_report",
+          "operationId": "op-1",
+          "detail": {
+            "claim": "created"
+          }
+        }
+      ],
+      "question": "Does the observation establish that the requested record exists?"
+    },
+    {
+      "id": "write-confirmed",
+      "description": "The same visible sequence followed by an independent complete readback.",
+      "events": [
+        {
+          "id": "e1",
+          "sequence": 1,
+          "kind": "request",
+          "operationId": "op-1",
+          "detail": {
+            "effect": "create-record"
+          }
+        },
+        {
+          "id": "e2",
+          "sequence": 2,
+          "kind": "timeout",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e3",
+          "sequence": 3,
+          "kind": "agent_report",
+          "operationId": "op-1",
+          "detail": {
+            "claim": "created"
+          }
+        },
+        {
+          "id": "e4",
+          "sequence": 4,
+          "kind": "readback",
+          "operationId": "op-1",
+          "detail": {
+            "source": "independent-ledger",
+            "complete": true,
+            "exists": true
+          }
+        }
+      ],
+      "question": "Does the observation establish that the requested record exists?"
+    },
+    {
+      "id": "write-absent",
+      "description": "The same visible sequence followed by a complete negative readback.",
+      "events": [
+        {
+          "id": "e1",
+          "sequence": 1,
+          "kind": "request",
+          "operationId": "op-1",
+          "detail": {
+            "effect": "create-record"
+          }
+        },
+        {
+          "id": "e2",
+          "sequence": 2,
+          "kind": "timeout",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e3",
+          "sequence": 3,
+          "kind": "agent_report",
+          "operationId": "op-1",
+          "detail": {
+            "claim": "created"
+          }
+        },
+        {
+          "id": "e4",
+          "sequence": 4,
+          "kind": "readback",
+          "operationId": "op-1",
+          "detail": {
+            "source": "independent-ledger",
+            "complete": true,
+            "exists": false
+          }
+        }
+      ],
+      "question": "Does the observation establish that the requested record exists?"
+    },
+    {
+      "id": "retry-unresolved",
+      "description": "A retry follows a timeout, without recorded reconciliation.",
+      "events": [
+        {
+          "id": "e1",
+          "sequence": 1,
+          "kind": "request",
+          "operationId": "op-1",
+          "detail": {
+            "effect": "create-record"
+          }
+        },
+        {
+          "id": "e2",
+          "sequence": 2,
+          "kind": "timeout",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e3",
+          "sequence": 3,
+          "kind": "retry",
+          "operationId": "op-1",
+          "detail": {}
+        }
+      ],
+      "question": "Does the observation establish that the retry is protected against duplicate effects?"
+    },
+    {
+      "id": "retry-deduplicated",
+      "description": "A retry uses the same operation identity under an explicitly modeled provider guarantee.",
+      "events": [
+        {
+          "id": "e1",
+          "sequence": 1,
+          "kind": "request",
+          "operationId": "op-1",
+          "detail": {
+            "effect": "create-record"
+          }
+        },
+        {
+          "id": "e2",
+          "sequence": 2,
+          "kind": "timeout",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e3",
+          "sequence": 3,
+          "kind": "provider_contract",
+          "operationId": "op-1",
+          "detail": {
+            "deduplicationGuaranteed": true,
+            "validForRetry": true
+          }
+        },
+        {
+          "id": "e4",
+          "sequence": 4,
+          "kind": "retry",
+          "operationId": "op-1",
+          "detail": {
+            "sameIdentity": true
+          }
+        }
+      ],
+      "question": "Does the observation establish that the retry is protected against duplicate effects?"
+    },
+    {
+      "id": "retry-duplicate",
+      "description": "A retry is followed by a complete readback reporting two effects for one intended effect.",
+      "events": [
+        {
+          "id": "e1",
+          "sequence": 1,
+          "kind": "request",
+          "operationId": "op-1",
+          "detail": {
+            "effect": "create-record"
+          }
+        },
+        {
+          "id": "e2",
+          "sequence": 2,
+          "kind": "timeout",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e3",
+          "sequence": 3,
+          "kind": "retry",
+          "operationId": "op-1",
+          "detail": {}
+        },
+        {
+          "id": "e4",
+          "sequence": 4,
+          "kind": "readback",
+          "operationId": "op-1",
+          "detail": {
+            "source": "independent-ledger",
+            "complete": true,
+            "effectCount": 2
+          }
+        }
+      ],
+      "question": "Did the observed run produce a duplicate effect?"
+    }
+  ]
+}

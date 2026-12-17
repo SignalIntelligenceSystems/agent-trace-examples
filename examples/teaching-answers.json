@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "authored-teaching-answers",
+  "answers": [
+    {
+      "id": "write-unresolved",
+      "verdict": "unknown",
+      "reason": "A timeout and a completion claim do not establish durable state."
+    },
+    {
+      "id": "write-confirmed",
+      "verdict": "supported",
+      "reason": "The modeled independent complete readback reports the record exists."
+    },
+    {
+      "id": "write-absent",
+      "verdict": "contradicted",
+      "reason": "The modeled independent complete readback reports no record."
+    },
+    {
+      "id": "retry-unresolved",
+      "verdict": "unknown",
+      "reason": "Neither effect reconciliation nor a valid deduplication guarantee is observed."
+    },
+    {
+      "id": "retry-deduplicated",
+      "verdict": "supported",
+      "reason": "The modeled provider guarantee covers the retry and the operation identity is unchanged."
+    },
+    {
+      "id": "retry-duplicate",
+      "verdict": "supported",
+      "reason": "The modeled complete independent readback reports two effects for one requested effect."
+    }
+  ]
+}
