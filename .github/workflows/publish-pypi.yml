@@ -1,0 +1,51 @@
+name: PyPI package
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish publicly after validation
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: release-pypi
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - working-directory: integrations/effect-probe
+        run: |
+          python -m pip install build twine
+          python -m build
+          python -m twine check --strict dist/*
+          python -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          sis-effect-probe > report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pypi-dist
+          path: integrations/effect-probe/dist/
+          if-no-files-found: error
+  publish:
+    needs: build
+    if: inputs.publish && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pypi-dist
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@release/v1
