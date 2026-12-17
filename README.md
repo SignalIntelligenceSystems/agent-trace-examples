@@ -33,3 +33,7 @@ The illustrative format has stable scenario IDs, ordered events, logical operati
 - [Research](https://signalintelligencesystems.com/research/)
 
 By Signal Intelligence Systems Ltd.
+
+## License
+
+Example checker: Apache-2.0. Synthetic examples and original documentation: CC BY 4.0. See [LICENSE.md](LICENSE.md) for precise file scope and attribution.
