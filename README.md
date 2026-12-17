@@ -25,6 +25,11 @@ The write examples share an observation prefix. A completion statement does not 
 
 The illustrative format has stable scenario IDs, ordered events, logical operation identity and a question. It is not OTLP or a commercial Actor input schema. The separate answers use supported, contradicted and unknown relative to each question. They are authored teaching examples, not held-out or independently validated benchmark results; do not use their scores to claim general diagnostic performance.
 
+## Integrate
+
+- [OpenTelemetry Trace Adapter v0.1](integrations/otel-trace-adapter/): local OTLP/JSON structural projection with an evidence sidecar.
+- [Agent Integration SDK v0.1](integrations/agent-integration-sdk/): Node.js read-only MCP client with contract and budget verification.
+
 ## Explore further
 
 - [Interactive Lab](https://signalintelligencesystems.com/lab/)
@@ -36,4 +41,4 @@ By Signal Intelligence Systems Ltd.
 
 ## License
 
-Example checker: Apache-2.0. Synthetic examples and original documentation: CC BY 4.0. See [LICENSE.md](LICENSE.md) for precise file scope and attribution.
+Example checker and integration code: Apache-2.0. Synthetic examples and original documentation: CC BY 4.0. See [LICENSE.md](LICENSE.md) for precise file scope and attribution.

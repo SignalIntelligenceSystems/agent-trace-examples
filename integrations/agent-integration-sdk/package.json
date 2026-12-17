@@ -1,0 +1,23 @@
+{
+  "name": "@signal-intelligence-systems/agent-integration-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Read-only MCP discovery and conditional planning client",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.5.0"
+  },
+  "scripts": {
+    "test": "node test-hosted.mjs"
+  }
+}
