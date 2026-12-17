@@ -24,3 +24,13 @@ Limits: 16 traces, 512 spans, 4096 links, and a 4 MiB CLI file limit. Trace Expl
 Validation: local tests against the published analyzer engine 0.7.0 used two SDK-generated synthetic spans and a partial trace. The normalizer accepted the projection and correctly classified the missing parent as insufficient evidence. No hosted Actor runs or independent accuracy benchmark were performed. See [OTLP JSON specification](https://opentelemetry.io/docs/specs/otlp/) and [trace data model](https://opentelemetry.io/docs/specs/otel/trace/data-model/).
 
 Code: Apache-2.0. Original documentation and example data: CC BY 4.0, attribution Signal Intelligence Systems Ltd, 2026. See [repository licensing](../../LICENSE.md).
+
+
+## Install from source
+
+Run `npm pack` here and install the resulting tarball in a Node.js project with
+`npm install /path/to/sis-otel-trace-adapter-0.1.0.tgz`.
+Import `projectOtlp` from `sis-otel-trace-adapter`.
+
+Copyright 2026 Signal Intelligence Systems Ltd. Code under Apache-2.0.
+README and example.json under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
