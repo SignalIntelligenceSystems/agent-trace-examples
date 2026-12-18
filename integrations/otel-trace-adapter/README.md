@@ -1,4 +1,4 @@
-# OpenTelemetry Trace Adapter v0.1.0
+# OpenTelemetry Trace Adapter v0.1.1
 
 A local, dependency-free structural projection of OTLP/JSON (ExportTraceServiceRequest) into the Trace Quality Analyzer's native observations and an explicit evidence sidecar. Node.js 22+.
 
@@ -28,6 +28,13 @@ Code: Apache-2.0. Original documentation and example data: CC BY 4.0, attributio
 
 ## Which inference triggered the tool?
 
+From an npm project, install and run the included example:
+
+```sh
+npm install sis-otel-trace-adapter@0.1.1
+node node_modules/sis-otel-trace-adapter/causal-links.mjs
+```
+
 Run `node integrations/otel-trace-adapter/causal-links.mjs` from the repository root with Node.js 22+. The [fixture](causal-links.mjs) needs no credentials or dependencies.
 
 Two chat spans finish before a tool starts. Either chat could have requested the tool. Keep the span IDs, operations, timings and status codes fixed. Change the source from the first inference to the second, recording it in three ways.
@@ -45,7 +52,7 @@ Related discussion: [OpenTelemetry GenAI #309](https://github.com/open-telemetry
 ## Install from source
 
 Run `npm pack` here and install the resulting tarball in a Node.js project with
-`npm install /path/to/sis-otel-trace-adapter-0.1.0.tgz`.
+`npm install /path/to/sis-otel-trace-adapter-0.1.1.tgz`.
 Import `projectOtlp` from `sis-otel-trace-adapter`.
 
 Copyright 2026 Signal Intelligence Systems Ltd. Code under Apache-2.0.
