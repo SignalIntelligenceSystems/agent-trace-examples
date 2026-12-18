@@ -26,6 +26,22 @@ Validation: local tests against the published analyzer engine 0.7.0 used two SDK
 Code: Apache-2.0. Original documentation and example data: CC BY 4.0, attribution Signal Intelligence Systems Ltd, 2026. See [repository licensing](../../LICENSE.md).
 
 
+## Which inference triggered the tool?
+
+Run `node integrations/otel-trace-adapter/causal-links.mjs` from the repository root with Node.js 22+. The [fixture](causal-links.mjs) needs no credentials or dependencies.
+
+Two chat spans finish before a tool starts. Either chat could have requested the tool. Keep the span IDs, operations, timings and status codes fixed. Change the source from the first inference to the second, recording it in three ways.
+
+| Encoding | Parent tree changes | Link target changes |
+| --- | --- | --- |
+| All siblings | No | No |
+| Tool links to inference | No | Yes |
+| Inference is the tool's parent | Yes | No |
+
+The sibling exports are identical. Choosing the most recent inference always selects the second and fails in the first case. With a link, inspect `evidence.spanEvidence[].links`. The structural projection alone omits this distinction. The fixture assigns trigger semantics to its one link by construction. A generic link can represent other relationships. Neither the parent choice nor the link proves the tool committed a write.
+
+Related discussion: [OpenTelemetry GenAI #309](https://github.com/open-telemetry/semantic-conventions-genai/issues/309).
+
 ## Install from source
 
 Run `npm pack` here and install the resulting tarball in a Node.js project with

@@ -69,6 +69,8 @@ The illustrative format has stable scenario IDs, ordered events, logical operati
 
 ## Integrate
 
+- [Which inference triggered the tool?](integrations/otel-trace-adapter/#which-inference-triggered-the-tool) Compare siblings, links and parents in six synthetic OTLP inputs.
+
 - [Pydantic AI + OpenAI Agents SDK](integrations/effect-probe/): compare two acknowledged calls with zero, one or two stored rows.
 
 - [LangGraph + OpenTelemetry](integrations/langgraph-otel/): capture parallel nodes and retries, then check whether an acknowledged write reached SQLite.
