@@ -42,9 +42,11 @@ for framework in ("pydantic-ai", "openai-agents"):
 
 Within each framework, the projected trace records one invocation and two acknowledged calls. The independent SQLite readback distinguishes the outcomes. The projection omits storage internals. A trace that records commit evidence could distinguish more cases. The experiment measures neither SDK failure rates nor automatic retries.
 
-[PyPI package](https://pypi.org/project/sis-effect-probe/0.1.0/) · [npm adapter](https://www.npmjs.com/package/sis-otel-trace-adapter/v/0.1.0)
+[PyPI package](https://pypi.org/project/sis-effect-probe/0.1.0/) · [npm adapter](https://www.npmjs.com/package/sis-otel-trace-adapter/v/0.1.1)
 
 ## Six teaching examples
+
+[Browse the six cases on Hugging Face](https://huggingface.co/datasets/SignalIntelligenceSystems/agent-trace-teaching-examples). Each row includes the answer. To try the questions first, start with the observations below.
 
 - `examples/observations.json`: six observable event sequences and questions.
 - `examples/teaching-answers.json`: separate authored explanations; open after attempting the questions.
