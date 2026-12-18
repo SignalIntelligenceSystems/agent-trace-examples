@@ -1,8 +1,50 @@
 # Agent Trace Examples
 
-Six small, synthetic execution traces for exploring evidence-aware agent reliability. Use them to reproduce common diagnostic problems without credentials, model calls, external services or real customer data.
+Two calls to the same tool returned acknowledgements. How many rows did the database store?
 
-## Start here
+**[Try the browser experiment](https://signalintelligencesystems.com/lab/ambiguity/)** · [Run the SQLite experiment](integrations/effect-probe/) · [Inspect an OTLP export](integrations/otel-trace-adapter/)
+
+## Try it in the browser
+
+1. Choose a row count, or decide that the trace leaves the question open.
+2. Select **Append each write** and change **Readback** to **Does any row exist?**. Which counts remain possible?
+3. Lose the first reply and retry. Compare the number of acknowledgements with **Count matching rows**. Turn on the unique key and compare again.
+4. Download the trace before and after changing the readback. The files should match if only the evidence changed. Load either JSON file into [Trace Explorer](https://signalintelligencesystems.com/lab/explorer/).
+
+The browser simulates a settled write with a lost reply. The two SDK templates change the recorded agent label. Run the package below to exercise the actual SDK tool dispatchers.
+
+## Reproduce the baseline locally
+
+Use Python 3.12 in a fresh virtual environment. Both SDKs use scripted models. No API key, model service or paid run is required.
+
+```sh
+python -m pip install sis-effect-probe==0.1.0
+sis-effect-probe > report.json
+```
+
+Save the following as `verify.py` next to the report and run `python verify.py`.
+
+```python
+import json
+from pathlib import Path
+
+raw = Path("report.json").read_bytes()
+report = json.loads(raw)
+for framework in ("pydantic-ai", "openai-agents"):
+    cases = report[framework]
+    names = ("omitted", "deduplicated", "append")
+    traces = [cases[k]["analyzerInput"] for k in names]
+    rows = [cases[k]["readbackRows"] for k in names]
+    assert traces[0] == traces[1] == traces[2]
+    assert rows == [0, 1, 2]
+    print(framework, rows)
+```
+
+Within each framework, the projected trace records one invocation and two acknowledged calls. The independent SQLite readback distinguishes the outcomes. The projection omits storage internals. A trace that records commit evidence could distinguish more cases. The experiment measures neither SDK failure rates nor automatic retries.
+
+[PyPI package](https://pypi.org/project/sis-effect-probe/0.1.0/) · [npm adapter](https://www.npmjs.com/package/sis-otel-trace-adapter/v/0.1.0)
+
+## Six teaching examples
 
 - `examples/observations.json`: six observable event sequences and questions.
 - `examples/teaching-answers.json`: separate authored explanations; open after attempting the questions.
