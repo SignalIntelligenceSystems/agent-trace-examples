@@ -1,0 +1,6 @@
+{"id":"begin","kind":"task_start","task":"check","actor":"worker","at":1}
+{"id":"price","kind":"tool_call","correlation":"price-1","parents":["begin"],"task":"check","actor":"worker","at":2}
+{"id":"stock","kind":"tool_call","correlation":"stock-1","parents":["begin"],"task":"check","actor":"worker","at":3}
+{"id":"first","kind":"tool_result","correlation":"stock-1","task":"check","actor":"worker","at":4}
+{"id":"second","kind":"tool_result","correlation":"price-2","task":"check","actor":"worker","at":5}
+{"id":"end","kind":"task_complete","parents":["begin"],"task":"check","actor":"worker","at":6}

@@ -2,6 +2,8 @@
 
 A read-only Node.js 22+ integration client for Signal Intelligence MCP. Discover published products, check compatibility and validate conditional execution plans, including version, schema, budget and provider-target consistency. It never starts provider jobs or makes payments.
 
+For single-trace checks, [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/) has a [separate HTTP contract](https://analysis.signalintelligencesystems.com/products/agent-reliability/integration.json). Read the contract directly. The SDK does not invoke this service.
+
 From a checkout of this repository:
 
 ```sh

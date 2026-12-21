@@ -5,6 +5,8 @@ Each SDK dispatches a real Python tool against a fresh SQLite database. Local sc
 models request the calls on separate turns with distinct call IDs and the same logical
 operation key. No model credentials or hosted analyzer are needed.
 
+Before checking durable writes, can you match each result to a call? [Change one correlation ID](../../examples/tool-correlation/) and compare the two synthetic files in [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/). Use SQLite readback here to count the writes.
+
 ## Run from this directory
 
 Use a fresh Python 3.12 environment with external instrumentation off.

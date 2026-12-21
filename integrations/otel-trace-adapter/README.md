@@ -8,6 +8,8 @@ const { analyzerInput, evidence } = projectOtlp(JSON.parse(otlpJson));
 console.log(evidence.notes);
 ```
 
+Looking for a missing tool response? [Try a paired JSONL example](../../examples/tool-correlation/) in [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/). That service accepts a single event sequence. The raw OTLP export and the observations generated here use different formats.
+
 Try the synthetic fixture:
 
 ```sh

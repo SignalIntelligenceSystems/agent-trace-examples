@@ -4,6 +4,8 @@ Both runs acknowledge the write and finish with an OK graph span. Only one commi
 
 For a separate experiment across an interrupt and resume, see [Logical Operation Correlation](#logical-operation-correlation).
 
+For a quick check of out-of-order results, [compare two short traces](../../examples/tool-correlation/) in [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/). Use those JSONL files for the comparison. Keep the LangGraph export local for the SQLite experiment below.
+
 ## Run locally
 
 Tested with Python 3.12 and Node.js 24. From this directory in a fresh virtual environment with external tracing disabled, run

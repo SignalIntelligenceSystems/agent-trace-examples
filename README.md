@@ -4,6 +4,8 @@ Two calls to the same tool returned acknowledgements. How many rows did the data
 
 **[Try the browser experiment](https://signalintelligencesystems.com/lab/ambiguity/)** · [Run the SQLite experiment](integrations/effect-probe/) · [Inspect an OTLP export](integrations/otel-trace-adapter/)
 
+Two calls and two results can still leave a call unmatched. [Compare two six-event traces](examples/tool-correlation/) or open [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/) and choose **Load example**.
+
 ## Try it in the browser
 
 1. Choose a row count, or decide that the trace leaves the question open.
