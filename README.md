@@ -14,7 +14,7 @@ Two calls and two results can still leave a call unmatched. [Compare two six-eve
 
 The model comparison uses aggregate counts. The exercises use invented examples. No model access, accounts or paid execution are required.
 
-Read [When an Agent Skill Helps in One Harness and Hurts in Another](https://signalintelligencesystems.com/research/findings/agent-skill-harness-reversal/) alongside the second evaluator exercise. Try changing the retry limit in [Free Multi-Agent Simulation](https://signalintelligencesystems.com/products/free-multi-agent-simulation/).
+Try the [reader exercise](examples/evaluator-exercises/) with fixed answers, then change the retry limit in [Free Multi-Agent Simulation](https://signalintelligencesystems.com/products/free-multi-agent-simulation/).
 
 ## Try it in the browser
 
