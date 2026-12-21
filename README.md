@@ -6,6 +6,16 @@ Two calls to the same tool returned acknowledgements. How many rows did the data
 
 Two calls and two results can still leave a call unmatched. [Compare two six-event traces](examples/tool-correlation/) or open [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/) and choose **Load example**.
 
+## Three offline experiments
+
+1. [OpenTelemetry link loss](examples/otel-link-loss/) — Which trigger information survives encoding and projection?
+2. [Structural and semantic analysis](examples/structural-and-semantic/) — Separate workflow recovery from correctness on the user’s task.
+3. [Three evaluator exercises](examples/evaluator-exercises/) — Change the evidence, reader or order of operations while holding other inputs fixed.
+
+The model comparison uses aggregate counts. The exercises use invented examples. No model access, accounts or paid execution are required.
+
+Read [When an Agent Skill Helps in One Harness and Hurts in Another](https://signalintelligencesystems.com/research/findings/agent-skill-harness-reversal/) alongside the second evaluator exercise. Try changing the retry limit in [Free Multi-Agent Simulation](https://signalintelligencesystems.com/products/free-multi-agent-simulation/).
+
 ## Try it in the browser
 
 1. Choose a row count, or decide that the trace leaves the question open.
@@ -94,3 +104,4 @@ By Signal Intelligence Systems Ltd.
 
 Example checker and integration code: Apache-2.0. Synthetic examples and original documentation: CC BY 4.0. See [LICENSE.md](LICENSE.md) for precise file scope and attribution.
 
+For the OTLP experiment, see the [source credits and scope](examples/otel-link-loss/#credit-and-scope) before adapting the controls.

@@ -1,0 +1,71 @@
+{
+  "decision": {
+    "after_readback": [
+      "stop",
+      "approve",
+      "stop"
+    ],
+    "always_approve_wrong": 2,
+    "always_stop_wrong": 1,
+    "closed_counts": [
+      0,
+      1,
+      2
+    ],
+    "receipt": "accepted",
+    "receipt_only": "abstain"
+  },
+  "harness": {
+    "decorated": {
+      "bare": false,
+      "field": true
+    },
+    "misleading": {
+      "bare": false,
+      "field": false
+    },
+    "plain": {
+      "bare": true,
+      "field": false
+    },
+    "wrong": {
+      "bare": false,
+      "field": false
+    }
+  },
+  "verification": {
+    "schedules": [
+      {
+        "both": "approve",
+        "count_only": "abstain",
+        "effect_count": 1,
+        "order": [
+          "dispatch",
+          "write",
+          "revoke"
+        ],
+        "permission_at_writes": [
+          true
+        ],
+        "permission_now": false,
+        "permission_only": "abstain"
+      },
+      {
+        "both": "stop",
+        "count_only": "abstain",
+        "effect_count": 1,
+        "order": [
+          "dispatch",
+          "revoke",
+          "write"
+        ],
+        "permission_at_writes": [
+          false
+        ],
+        "permission_now": false,
+        "permission_only": "stop"
+      }
+    ],
+    "two_copies_count_only": "stop"
+  }
+}

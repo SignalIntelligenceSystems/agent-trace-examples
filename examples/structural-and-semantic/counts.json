@@ -1,0 +1,35 @@
+{
+  "stories": 16,
+  "sharedWorkflows": 3,
+  "structuralMatches": 48,
+  "cells": {
+    "mistral-raw": {
+      "both": 13,
+      "semanticOnly": 7,
+      "workflowOnly": 19,
+      "neither": 9,
+      "recoveredCorrections": 7
+    },
+    "mistral-plus": {
+      "both": 12,
+      "semanticOnly": 6,
+      "workflowOnly": 20,
+      "neither": 10,
+      "recoveredCorrections": 6
+    },
+    "gemma-raw": {
+      "both": 15,
+      "semanticOnly": 7,
+      "workflowOnly": 17,
+      "neither": 9,
+      "recoveredCorrections": 7
+    },
+    "gemma-plus": {
+      "both": 21,
+      "semanticOnly": 4,
+      "workflowOnly": 16,
+      "neither": 7,
+      "recoveredCorrections": 4
+    }
+  }
+}
