@@ -4,6 +4,7 @@ Copyright 2026 Signal Intelligence Systems Ltd.
 
 | Material | License |
 | --- | --- |
+| examples/driftproof-005/ (SIS scripts, text and derived tables, with Driftproof attribution in the [supplement](examples/driftproof-005/)) | Apache-2.0 ([full text](examples/driftproof-005/LICENSE)) |
 | examples/otel-link-loss/links.py, examples/otel-link-loss/projection.mjs, examples/structural-and-semantic/check.py, examples/evaluator-exercises/sis_research_examples.py | Apache-2.0 ([full text](LICENSES/Apache-2.0.txt)) |
 | examples/otel-link-loss/README.md, examples/structural-and-semantic/README.md, examples/evaluator-exercises/README.md, examples/structural-and-semantic/counts.json, examples/evaluator-exercises/expected.json | CC BY 4.0 ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en)) |
 | check.mjs, examples/tool-correlation/check.mjs, integrations/**/*.mjs and integrations/langgraph-otel/*.py, integrations/langgraph-otel/requirements.txt, integrations/effect-probe/*.py, integrations/effect-probe/pyproject.toml, integrations/otel-trace-adapter/package.json | Apache-2.0 ([full text](LICENSES/Apache-2.0.txt)) |

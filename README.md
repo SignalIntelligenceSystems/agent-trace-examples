@@ -6,6 +6,10 @@ Two calls to the same tool returned acknowledgements. How many rows did the data
 
 Two calls and two results can still leave a call unmatched. [Compare two six-event traces](examples/tool-correlation/) or open [Free Agent Reliability Analysis](https://analysis.signalintelligencesystems.com/products/agent-reliability/) and choose **Load example**.
 
+## Independent reproduction
+
+[Driftproof Report #005](examples/driftproof-005/) · Rebuild the saved report and check how leaving out one task reverses the sign of seven of 30 cost estimates. Includes all 210 calculations. No model calls required.
+
 ## Three offline experiments
 
 1. [OpenTelemetry link loss](examples/otel-link-loss/) — Which trigger information survives encoding and projection?

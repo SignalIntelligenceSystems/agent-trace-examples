@@ -1,0 +1,43 @@
+{
+  "source": "https://driftproofhq.com/reports/005/",
+  "repository": "https://github.com/driftproofhq/driftproof",
+  "commit": "3514a49ac711eaee3dd2e7961622c0b700b9186e",
+  "version": "v0.32.0",
+  "comparedOn": "2026-12-22",
+  "artifact": {
+    "bytes": 76882,
+    "sha256": "2e6457c539992df7f926f9e5649d5b6cd8b3f87ad5439e3edc069b56c1526485",
+    "compared": [
+      "tracked",
+      "rebuilt",
+      "live"
+    ],
+    "verifiedReceipts": 30,
+    "changedInputTokens": {
+      "before": 29883,
+      "after": 29884,
+      "schemaValid": true,
+      "hashValid": false,
+      "renderExit": 1
+    },
+    "missingReceiptRenderExit": 1
+  },
+  "statistics": {
+    "models": 3,
+    "skills": 10,
+    "combinations": 30,
+    "matchedTasksPerCombination": 7,
+    "generationRecords": 420,
+    "recordedScores": 2100,
+    "omissions": 210,
+    "reversingOmissions": 8,
+    "reversingCombinations": 7,
+    "writingPlansReversalsByModel": {
+      "claude-fable-5": 1,
+      "claude-sonnet-5": 2,
+      "gpt-5.6-sol": 1
+    },
+    "units": "USD per 1,000 generation calls, skill minus baseline"
+  },
+  "modelExecutionsBySIS": 0
+}
