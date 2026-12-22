@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: Please cite this exact software revision when using the reproduction or derived tables. Credit Driftproof separately
+  for the original report and observations.
+type: software
+title: 'When one task changes the cost of a skill — Independent reproduction and sensitivity analysis of Driftproof Report
+  #005'
+authors:
+- name: Signal Intelligence Systems Ltd
+version: c3d5d095369e5596c4255bdfbf529d57fdfd415c
+commit: c3d5d095369e5596c4255bdfbf529d57fdfd415c
+date-released: '2026-12-22'
+license: Apache-2.0
+repository-code: https://github.com/SignalIntelligenceSystems/agent-trace-examples/tree/c3d5d095369e5596c4255bdfbf529d57fdfd415c/examples/driftproof-005
+url: https://signalintelligencesystems.com/research/findings/driftproof-005-cost-sensitivity/
+keywords:
+- computational reproducibility
+- AI agent skills
+- large language model evaluation
+- benchmark sensitivity
+- leave-one-task-out analysis
+- paired comparisons
+- token costs
+- Driftproof Report 005
+abstract: |-
+  How much can one task change an estimate of the cost of using an AI agent skill? Signal Intelligence Systems Ltd independently rebuilt Driftproof Report #005 from 30 published receipts at Driftproof v0.32.0. The rebuilt HTML matched the tracked report and the public copy captured on 22 December 2026 byte for byte. We checked the recorded score summaries and cost arithmetic for 420 generation records and 2,100 scores.
+
+  For each of 30 model–skill combinations, we removed both arms of one matched task at a time and averaged the remaining six paired cost differences. We used frozen token rates and tested signs before rounding. Seven combinations reversed direction in at least one of 210 omissions. Eight omissions reversed the sign because one combination changed direction twice. For Claude Fable 5 with writing-plans, omitting bite-sized-tdd-steps changed a modeled saving of USD 196.77 into an added cost of USD 39.37 per 1,000 generation calls.
+
+  The software includes offline checks, derived token differences and sensitivity tables. Driftproof supplied the original report, receipts and renderer. SIS performed the reproduction and sensitivity analysis. All 30 receipts returned NOT_MEASURED under the pinned verdict function because answered_by was absent. We did not rerun models, authenticate the original executions or independently judge the answers. These dependent omissions measure sensitivity to task composition. They do not estimate run-to-run uncertainty or actual charges.
+doi: '10.5281/zenodo.25536836'
+identifiers:
+  - type: doi
+    value: '10.5281/zenodo.25536835'
+    description: All versions of the reproduction software
+  - type: url
+    value: https://zenodo.org/records/25536836
+    description: Archived software record on Zenodo

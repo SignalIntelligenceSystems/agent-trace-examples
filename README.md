@@ -10,6 +10,14 @@ Two calls and two results can still leave a call unmatched. [Compare two six-eve
 
 [Driftproof Report #005](examples/driftproof-005/) · Rebuild the saved report and check how leaving out one task reverses the sign of seven of 30 cost estimates. Includes all 210 calculations. No model calls required.
 
+### Cite the reproduction software
+
+> Signal Intelligence Systems Ltd (2026). When one task changes the cost of a skill — Independent reproduction and sensitivity analysis of Driftproof Report #005 (revision c3d5d095369e5596c4255bdfbf529d57fdfd415c) [Software]. https://doi.org/10.5281/zenodo.25536836
+
+[Zenodo record](https://zenodo.org/records/25536836) · [All versions](https://doi.org/10.5281/zenodo.25536835) · [CITATION.cff](citations/driftproof-005/CITATION.cff) · [Archived source](https://github.com/SignalIntelligenceSystems/agent-trace-examples/tree/c3d5d095369e5596c4255bdfbf529d57fdfd415c/examples/driftproof-005)
+
+This citation covers the SIS reproduction and derived tables. Credit [Driftproof](https://driftproofhq.com/reports/005/) separately for the original report and observations. Read the [SIS article](https://signalintelligencesystems.com/research/findings/driftproof-005-cost-sensitivity/) for the method and limitations.
+
 ## Three offline experiments
 
 1. [OpenTelemetry link loss](examples/otel-link-loss/) — Which trigger information survives encoding and projection?
