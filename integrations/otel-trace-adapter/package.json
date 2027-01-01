@@ -1,9 +1,12 @@
 {
   "name": "sis-otel-trace-adapter",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local OTLP JSON projection for Trace Quality Analyzer with a separate evidence record",
   "type": "module",
-  "exports": "./project-otlp.mjs",
+  "exports": {
+    ".": "./project-otlp.mjs",
+    "./review": "./otlp-review.mjs"
+  },
   "engines": {
     "node": ">=22"
   },
@@ -12,7 +15,14 @@
     "convert.mjs",
     "test.mjs",
     "example.json",
-    "causal-links.mjs"
+    "causal-links.mjs",
+    "integrity-core.mjs",
+    "otlp-review.mjs",
+    "review-cli.mjs",
+    "prepare-free.mjs",
+    "validate-prepared.mjs",
+    "LICENSE-APACHE",
+    "LICENSE.md"
   ],
   "scripts": {
     "test": "node test.mjs && node causal-links.mjs"
@@ -22,5 +32,9 @@
     "url": "git+https://github.com/SignalIntelligenceSystems/agent-trace-examples.git",
     "directory": "integrations/otel-trace-adapter"
   },
-  "license": "Apache-2.0 AND CC-BY-4.0"
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "bin": {
+    "sis-otel-review": "./review-cli.mjs",
+    "sis-otel-prepare-free": "./prepare-free.mjs"
+  }
 }
