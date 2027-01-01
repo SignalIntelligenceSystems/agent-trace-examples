@@ -1,4 +1,4 @@
-# OpenTelemetry Trace Adapter v0.1.1
+# OpenTelemetry Trace Adapter v0.1.2
 
 A local, dependency-free structural projection of OTLP/JSON (ExportTraceServiceRequest) into the Trace Quality Analyzer's native observations and an explicit evidence sidecar. Node.js 22+.
 
@@ -59,3 +59,17 @@ Import `projectOtlp` from `sis-otel-trace-adapter`.
 
 Copyright 2026 Signal Intelligence Systems Ltd. Code under Apache-2.0.
 README and example.json under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Optional local conversion review (0.1.2)
+
+The original projection API and converter output are unchanged. Keep both the original OTLP export and the complete projection on your device. Compare the selected relationships and the evidence sidecar before handing the structural analyzerInput to Trace Explorer. A link can change while the structural observations stay identical.
+
+```sh
+node node_modules/sis-otel-trace-adapter/convert.mjs example.json > projection.json
+npx --no-install sis-otel-review otlp example.json projection.json > private-review.json
+npx --no-install sis-otel-prepare-free projection.json 1 > structural-free.json
+npx --no-install sis-otel-review otlp example.json projection.json structural-free.json > private-review-with-free.json
+```
+
+The optional prepared Free input is one selected structural trace, not canonical tool events. The Free service accepts one trace; the original, sidecar and review receipt must remain local. The reviewer distinguishes unsupported span links and events in structural output, conflicts, omissions and unknown source. If the original is unavailable, use `sis-otel-review projection-only projection.json`; source matching remains unknown. Review digests and original IDs are private material. No submission is performed. The exact receiver may reject otherwise valid prepared input; review before sharing. Neither review grants retry authority or verifies actual execution or effects.
+
