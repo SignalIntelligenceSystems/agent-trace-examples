@@ -1,4 +1,4 @@
-# OpenTelemetry Trace Adapter v0.1.2
+# OpenTelemetry Trace Adapter v0.1.3
 
 A local, dependency-free structural projection of OTLP/JSON (ExportTraceServiceRequest) into the Trace Quality Analyzer's native observations and an explicit evidence sidecar. Node.js 22+.
 
@@ -37,7 +37,7 @@ npm install sis-otel-trace-adapter
 node node_modules/sis-otel-trace-adapter/causal-links.mjs
 ```
 
-For a reproducible installation of the verified v0.1.2 release, use `npm install sis-otel-trace-adapter@0.1.2`. Earlier v0.1.1 remains a historical projection reference; it does not provide the two conversion-review commands. The immutable npm v0.1.2 archive README contains outdated v0.1.1 examples; use this current guide instead.
+For a reproducible installation of this v0.1.3 release, use `npm install sis-otel-trace-adapter@0.1.3`. This is a documentation-only revision; the v0.1.2 conversion-review code is unchanged. Earlier v0.1.1 remains a historical projection reference; it does not provide the two conversion-review commands. The immutable npm v0.1.2 archive README contains outdated v0.1.1 examples; use this current guide instead.
 
 Run `node integrations/otel-trace-adapter/causal-links.mjs` from the repository root with Node.js 22+. The [fixture](causal-links.mjs) needs no credentials or dependencies.
 
@@ -56,7 +56,7 @@ Related discussion: [OpenTelemetry GenAI #309](https://github.com/open-telemetry
 ## Install from source
 
 Run `npm pack` here and install the resulting tarball in a Node.js project with
-`npm install /path/to/sis-otel-trace-adapter-0.1.2.tgz` for the v0.1.2 source. For another source revision, use the actual filename emitted by `npm pack`.
+`npm install /path/to/sis-otel-trace-adapter-0.1.3.tgz` for the v0.1.3 source. For another source revision, use the actual filename emitted by `npm pack`.
 Import `projectOtlp` from `sis-otel-trace-adapter`.
 
 Copyright 2026 Signal Intelligence Systems Ltd. Code under Apache-2.0.
@@ -64,7 +64,7 @@ README and example.json under [CC BY 4.0](https://creativecommons.org/licenses/b
 
 ## Optional local conversion review (0.1.2)
 
-The original projection API and converter output are unchanged. Ensure the installed adapter is v0.1.2 or a later version providing both commands. Keep both the original OTLP export and the complete projection on your device. Compare the selected relationships and the evidence sidecar before handing the structural analyzerInput to Trace Explorer. A link can change while the structural observations stay identical.
+The original projection API and converter output are unchanged. Ensure the installed adapter is v0.1.2 or a later version providing both commands. Use your own selected OTLP JSON named example.json in the project directory, or copy the bundled node_modules/sis-otel-trace-adapter/example.json into that directory for this synthetic example. Keep both the original OTLP export and the complete projection on your device. Compare the selected relationships and the evidence sidecar before handing the structural analyzerInput to Trace Explorer. A link can change while the structural observations stay identical.
 
 ```sh
 node node_modules/sis-otel-trace-adapter/convert.mjs example.json > projection.json
