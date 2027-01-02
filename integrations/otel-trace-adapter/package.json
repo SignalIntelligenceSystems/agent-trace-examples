@@ -1,6 +1,6 @@
 {
   "name": "sis-otel-trace-adapter",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Local OTLP JSON projection for Trace Quality Analyzer with a separate evidence record",
   "type": "module",
   "exports": {
