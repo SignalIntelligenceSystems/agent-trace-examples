@@ -66,7 +66,7 @@ for framework in ("pydantic-ai", "openai-agents"):
 
 Within each framework, the projected trace records one invocation and two acknowledged calls. The independent SQLite readback distinguishes the outcomes. The projection omits storage internals. A trace that records commit evidence could distinguish more cases. The experiment measures neither SDK failure rates nor automatic retries.
 
-[PyPI package](https://pypi.org/project/sis-effect-probe/0.1.0/) · [npm adapter](https://www.npmjs.com/package/sis-otel-trace-adapter) · [verified adapter reference v0.1.2](https://www.npmjs.com/package/sis-otel-trace-adapter/v/0.1.2) · [current adapter installation guide](integrations/otel-trace-adapter/README.md)
+[PyPI package](https://pypi.org/project/sis-effect-probe/0.1.0/) · [npm adapter](https://www.npmjs.com/package/sis-otel-trace-adapter) · [verified adapter reference v0.1.3](https://www.npmjs.com/package/sis-otel-trace-adapter/v/0.1.3) · [current adapter installation guide](integrations/otel-trace-adapter/README.md)
 
 ## Six teaching examples
 
